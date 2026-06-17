@@ -1,0 +1,4 @@
+order_id,order_date,customer_id,customer_name,email,country,city,region,product_id,product_name,category,brand,quantity,unit_price,status,created_at
+2001,2026-06-06,201,Bad Quantity,badq@example.com,USA,Austin,South,1,Laptop,Electronics,Lenovo,-1,899.99,completed,2026-06-06 10:00:00
+2002,,202,Missing Date,missing@example.com,USA,Austin,South,2,Mouse,Electronics,Logitech,2,25.00,completed,2026-06-06 11:00:00
+2003,2026-06-06,203,Bad Status,bads@example.com,USA,Austin,South,3,Chair,Furniture,Ikea,1,100.00,unknown,2026-06-06 12:00:00
